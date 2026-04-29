@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva Futevôlei</title>
+    <style>
+        body { font-family: sans-serif;
+              display: flex; 
+              justify-content: center; 
+              padding: 20px;
+            background-image:url('https://t4.ftcdn.net/jpg/01/08/65/69/360_F_108656965_Ygjzq8LrCXKw130kuKQ1fuJGnCgix7zM.jpg'); 
+         background-size: cover;
+        background-repeat: no-repeat;}
+
+        .card { background: rgb(221, 184, 120); padding: 2rem;
+             border-radius: 12px;
+              box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+               width: 100%;
+                max-width: 400px; }
+
+        h2 { color: #7b6529;
+             text-align: center; }
+
+        label { display: block;
+             margin: 10px 0 5px;
+              font-weight: bold; }
+
+        input, select, button { width: 100%;
+             padding: 10px;
+              margin-bottom: 15px;
+               border: 1px solid #ddd;
+                border-radius: 6px;
+                 box-sizing: border-box; }
+    
+        button { background: #5c4f18;
+             color: white; border: none; 
+             font-size: 16px;
+              cursor: pointer;
+               transition: 0.3s; }
+
+         
+
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Quadra JK sports futvolei</h2>
+    <form id="formAgendamento">
+        <label>Nome do Atleta</label>
+        <input type="text" placeholder="Seu nome" required>
+        
+
+        <label>Data</label>
+        <input type="date" required>
+
+        <label>Horário</label>
+        <select required>
+            <option value="">Selecione um horário</option>
+            <option>08:00 - 09:00</option>
+            <option>09:00 - 10:00</option>
+            <option>17:00 - 18:00</option>
+            <option>18:00 - 19:00</option>
+            <option>19:00 - 20:00</option>
+        </select>
+
+        <label>Quadra</label>
+        <select>
+            <option>Quadra Central (Areia)</option>
+            <option>Quadra 02</option>
+        </select>
+
+        <button type="submit">Confirmar Agendamento</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById('formAgendamento').onsubmit = function(e) {
+        e.preventDefault();
+        alert('Reserva enviada com sucesso! Verifique a disponibilidade.');
+    };
+</script>
+
+</body>
+</html>
